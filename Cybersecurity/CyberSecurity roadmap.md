@@ -1,0 +1,3 @@
+[[XSS]]
+[[SQL injection]]
+[[OSINT]]
